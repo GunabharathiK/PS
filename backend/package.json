@@ -1,0 +1,52 @@
+{
+  "name": "printz-backend",
+  "version": "1.0.0",
+  "description": "Printz Payment Dashboard Backend with Express.js, MongoDB, JWT and RBAC",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "rbac",
+    "dashboard"
+  ],
+  "author": "Printz Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "express-validator": "^7.1.0",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.4.0",
+    "nodemailer": "^10.0.15",
+    "pdfkit": "^0.15.2",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "src",
+      ".env"
+    ],
+    "ext": "js,json,env",
+    "ignore": [
+      "uploads/*",
+      "node_modules/*",
+      "tests/*",
+      "*.log"
+    ]
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
